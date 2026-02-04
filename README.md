@@ -11,6 +11,6 @@ What to do:
      - For Task 1, implement PCA by computing covariance, eigenvalues, and eigenvectors, and projecting the data onto the principal components.
      - For Task 2, dynamically select the number of principal components based on explained variance.
      - For Task 3, optimize your implementation for performance and handle large datasets effectively.
-- Data used [Water National Rwanda](https://data.humdata.org/dataset/dhs-data-for-rwanda#) 
+- Data used [Water Data for Rwanda](https://data.humdata.org/dataset/dhs-data-for-rwanda#) 
 - Based on alignment within the group, find impactful Africanized data that has more than 10 columns. You shall not use generic data such as house price prediction data or Wine quality prediction data 
 - Make sure the output for each code cell is visible: After running the cells, ensure that the output of your code (plots, data, results) is displayed in the notebook.
